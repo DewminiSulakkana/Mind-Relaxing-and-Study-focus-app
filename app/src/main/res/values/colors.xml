@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="light_purple">#E0D1F9</color>
+    <color name="dark_purple">#6A1B9A</color>
+
+    <color name="bgColor">#2B2B2B</color>        <!-- app background behind card -->
+    <color name="cardColor">#D9CEF8</color>      <!-- outer card (light lavender) -->
+    <color name="panelColor">#CFC2F2</color>     <!-- inner panel -->
+    <color name="nameChip">#C9B9FF</color>       <!-- chips/buttons -->
+    <color name="textPrimary">#2B2342</color>
+    <color name="bottomBar">#C6B2AE</color>      <!-- bottom bar strip -->
+    <color name="fabColor">#9B87F5</color>
+</resources>

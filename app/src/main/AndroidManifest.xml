@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lab_Project">
+
+        <!-- Entry point of the app -->
+        <activity
+            android:name=".Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Other activities (not launchers) -->
+        <activity android:name=".MainActivity" android:exported="true" />
+        <activity android:name=".Onbording1" android:exported="true" />
+        <activity android:name=".Onbording2" android:exported="true" />
+        <activity android:name=".Onbording3" android:exported="true" />
+        <activity android:name=".Onbording4" android:exported="true" />
+        <activity android:name=".Signup" android:exported="true" />
+        <activity android:name=".Login" android:exported="true" />
+        <activity android:name=".Home" android:exported="true" />
+        <activity android:name=".RelaxingMusic" android:exported="true" />
+        <activity android:name=".Consultant" tools:ignore="Instantiatable" android:exported="true" />
+        <activity android:name=".Appointment" android:exported="true" />
+        <activity android:name=".Profile" android:exported="true" />
+        <activity android:name=".StudyMode" android:exported="true" />
+        <activity
+            android:name=".StuActiveMode"
+            android:screenOrientation="landscape"
+            android:exported="false" />
+        <activity android:name=".Message" android:exported="true" />
+
+    </application>
+</manifest>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#B9B1F0">
+
+    <TextView
+        android:id="@+id/onbording_text_1"
+        android:layout_width="398dp"
+        android:layout_height="54dp"
+        android:text="                    You are never alone.
+                                  Connect with caring consultants ready to listen."
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.61" />
+
+    <TextView
+        android:id="@+id/onbording1_test2"
+        android:layout_width="385dp"
+        android:layout_height="106dp"
+        android:text=" Our experienced counselors are here to chat when you need to talk. Schedule online appointments easily or meet them in person for deeper support."
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.384"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onbording_text_1"
+        app:layout_constraintVertical_bias="0.12" />
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip1"
+        android:layout_width="32dp"
+        android:layout_height="29dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.385"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onbording1_test2"
+        app:layout_constraintVertical_bias="0.437" />
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip2"
+        android:layout_width="32dp"
+        android:layout_height="29dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.443"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onbording1_test2"
+        app:layout_constraintVertical_bias="0.433" />
+
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip3"
+        android:layout_width="32dp"
+        android:layout_height="29dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onbording1_test2"
+        app:layout_constraintVertical_bias="0.437" />
+
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip4"
+        android:layout_width="32dp"
+        android:layout_height="29dp"
+        app:chipBackgroundColor="#FF000000"
+        app:chipStrokeColor="#FF000000"
+        app:chipSurfaceColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.562"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onbording1_test2"
+        app:layout_constraintVertical_bias="0.437" />
+
+    <TextView
+        android:id="@+id/welcomeid"
+        android:layout_width="392dp"
+        android:layout_height="56dp"
+        android:fontFamily="@font/kumar_one"
+        android:text="Emotional Support"
+        android:textColor="#C71A1919"
+        android:textColorHighlight="#973636"
+        android:textColorHint="#7E3D3D"
+        android:textColorLink="#CA7272"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:autoSizeMaxTextSize="100sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.842"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.538" />
+
+    <ImageView
+        android:id="@+id/onbording4"
+        android:layout_width="771dp"
+        android:layout_height="830dp"
+        android:layout_marginBottom="180dp"
+        app:layout_constraintBottom_toTopOf="@+id/chip2"
+        app:srcCompat="@drawable/onbording_4"
+        tools:layout_editor_absoluteX="-381dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

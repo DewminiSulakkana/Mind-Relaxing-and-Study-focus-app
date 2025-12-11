@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CalmApp</string>
+    <string name="back">Back</string>
+    <string name="edit_info">Edit info</string>
+    <string name="logout">Log out</string>
+    <string name="home">Home</string>
+    <string name="relaxing_tips">Relaxing Tips</string>
+    <string name="consultation">Consultation</string>
+    <string name="profile">Profile</string>
+    <string name="music_icon">Music Icon</string>
+    <string name="relaxing_sound_and_music">Relaxing sound and music</string>
+    <string name="study_icon">Study Icon</string>
+    <string name="study_tools_and_on_study_mode">Study tools and On study mode</string>
+    <string name="diary_icon">Diary Icon</string>
+    <string name="diary_writing">Diary writing</string>
+    <string name="funny_icon">Funny Icon</string>
+    <string name="funny_contents_and_videos">Funny contents and videos</string>
+    <string name="tracker_icon">Tracker Icon</string>
+    <string name="relaxation_works_tracker">Relaxation works tracker</string>
+    <string name="counseling_icon">Counseling Icon</string>
+    <string name="counseling_section">Counseling Section</string>
+    <string name="breath_let_your_mind_find_its_claim">Breath, let your mind find its claim.</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="songs">Songs</string>
+
+</resources>
